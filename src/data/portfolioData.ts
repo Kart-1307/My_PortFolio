@@ -18,7 +18,6 @@ export interface ProjectItem {
   stack: string[];
   tagline: string;
   bullets: string[];
-  resumeBullet?: string;
   architectureNotes: {
     label: string;
     detail: string;
@@ -26,7 +25,6 @@ export interface ProjectItem {
   badge?: string;
   githubUrl: string;
   liveUrl?: string;
-  featuredInResume?: boolean;
 }
 
 export interface SkillGroup {
@@ -120,8 +118,6 @@ export const PROJECTS: ProjectItem[] = [
       'Built a full-stack NSE/BSE research platform integrating live Upstox market feeds and Gemini-powered NLP sentiment scoring.',
       'Featured a zero-leakage 4-fold Walk-Forward ML ensemble, backtesting, and P25–P75 forecast cones.',
     ],
-    resumeBullet:
-      'Built a full-stack NSE/BSE research platform integrating live Upstox market feeds and Gemini-powered NLP sentiment scoring, featuring a zero-leakage 4-fold Walk-Forward ML ensemble, backtesting, and P25–P75 forecast cones.',
     architectureNotes: [
       {
         label: 'Market Ingestion & NLP',
@@ -138,7 +134,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
     githubUrl: 'https://github.com/Kart-1307/StockPilot',
     liveUrl: 'https://stockpilot-drab.vercel.app',
-    featuredInResume: true,
   },
   {
     id: 'cognilearn-ai',
@@ -152,8 +147,6 @@ export const PROJECTS: ProjectItem[] = [
       'Developed an AI-powered personalized learning platform featuring cognitive assessments and real-time focus tracking.',
       'Built dedicated student and educator management dashboards backed by Express.js, MongoDB, and Gemini AI.',
     ],
-    resumeBullet:
-      'Developed an AI-powered personalized learning platform featuring cognitive assessments, real-time focus tracking, and dedicated student and educator management dashboards.',
     architectureNotes: [
       {
         label: 'Adaptive Assessment',
@@ -170,7 +163,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
     githubUrl: 'https://github.com/Kart-1307/CogniLearn',
     liveUrl: 'https://cogni-learn-nu.vercel.app',
-    featuredInResume: true,
   },
   {
     id: 'scamguard-ai',
@@ -185,8 +177,6 @@ export const PROJECTS: ProjectItem[] = [
       'Developed an AI-based scam detection engine that analyzes SMS messages, emails, URLs, and voice inputs.',
       'Identifies suspicious linguistic and structural patterns to generate real-time risk scores.',
     ],
-    resumeBullet:
-      'Developed an AI-based scam detection engine that analyzes SMS messages, emails, URLs, and voice inputs to identify suspicious patterns and generate real-time risk scores.',
     architectureNotes: [
       {
         label: '4-Channel Ingestion',
@@ -202,7 +192,6 @@ export const PROJECTS: ProjectItem[] = [
       },
     ],
     githubUrl: 'https://github.com/Kart-1307/Scamguard-AI',
-    featuredInResume: true,
   },
   {
     id: 'andaaz-se',
@@ -217,8 +206,6 @@ export const PROJECTS: ProjectItem[] = [
       'Built and deployed a multilingual (EN/TA/HI) voice-to-cookbook application on AWS (S3, DynamoDB, EventBridge, EC2, Amplify).',
       'Integrated a Gemini + Groq pipeline with deterministic anti-hallucination guardrails and one-click PDF export.',
     ],
-    resumeBullet:
-      'Built and deployed a multilingual (EN/TA/HI) voice-to-cookbook application on AWS (S3, DynamoDB, EventBridge, EC2, Amplify), integrating a Gemini + Groq pipeline with deterministic anti-hallucination guardrails and one-click PDF export.',
     architectureNotes: [
       {
         label: 'Voice Capture & AWS Storage',
@@ -235,7 +222,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
     githubUrl: 'https://github.com/Kart-1307/Ande_Saaz_Amazon_McpCoders',
     liveUrl: 'https://ande-saaz-amazon-mcpcoders.amplify.app',
-    featuredInResume: true,
   },
   {
     id: 'agrivest',

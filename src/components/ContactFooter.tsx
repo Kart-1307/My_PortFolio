@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowLeft, Check, Copy, FileText, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowLeft, Check, Copy, Github, Linkedin, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PROFILE } from '../data/portfolioData';
 
@@ -63,14 +63,6 @@ export function ContactSection() {
                 </>
               )}
             </button>
-
-            <Link
-              to="/resume"
-              className="btn-secondary inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium"
-            >
-              <FileText className="h-4 w-4 text-[var(--accent)]" />
-              <span>Printable Resume</span>
-            </Link>
           </div>
         </div>
 
@@ -131,10 +123,10 @@ export function ContactSection() {
           <span>Education &amp; Certs</span>
         </Link>
         <Link
-          to="/resume"
+          to="/"
           className="inline-flex items-center gap-2 font-semibold text-[var(--accent)] hover:underline"
         >
-          <span>View Printable Resume →</span>
+          <span>Back to Home →</span>
         </Link>
       </div>
     </section>

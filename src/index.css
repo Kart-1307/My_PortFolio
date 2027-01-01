@@ -105,32 +105,3 @@
   transform: translateY(-1px);
   background-color: var(--bg-elevated);
 }
-
-@media print {
-  body {
-    background: #ffffff !important;
-    color: #000000 !important;
-  }
-
-  .no-print {
-    display: none !important;
-  }
-
-  .print-only-sheet {
-    position: static !important;
-    inset: auto !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    box-shadow: none !important;
-    border: none !important;
-    background: #ffffff !important;
-    color: #000000 !important;
-  }
-
-  @page {
-    size: A4;
-    margin: 12mm;
-  }
-}

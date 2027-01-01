@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { FileText, Menu, Moon, Sun, X } from 'lucide-react';
+import { Menu, Moon, Sun, X } from 'lucide-react';
 import { NavLink } from 'react-router-dom';
 
 interface NavbarProps {
@@ -20,7 +20,7 @@ export function Navbar({ isDark, onToggleTheme }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="no-print sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-[var(--border-subtle)] bg-[var(--bg-canvas)]/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
         <NavLink
           to="/"
@@ -66,21 +66,6 @@ export function Navbar({ isDark, onToggleTheme }: NavbarProps) {
           >
             {isDark ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
-
-          <NavLink
-            to="/resume"
-            onClick={() => setMobileOpen(false)}
-            className={({ isActive }) =>
-              `inline-flex items-center gap-2 rounded-xl px-4 py-2 text-xs font-semibold sm:text-sm ${
-                isActive
-                  ? 'border border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent-ink)]'
-                  : 'btn-primary'
-              }`
-            }
-          >
-            <FileText className="h-3.5 w-3.5" />
-            <span>Resume</span>
-          </NavLink>
 
           <button
             type="button"

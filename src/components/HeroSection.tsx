@@ -6,7 +6,6 @@ import {
   Check,
   Code2,
   Copy,
-  FileText,
   FolderGit2,
   Github,
   Linkedin,
@@ -102,11 +101,11 @@ export function HeroSection() {
                 </Link>
 
                 <Link
-                  to="/resume"
+                  to="/experience"
                   className="btn-secondary inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold"
                 >
-                  <FileText className="h-4 w-4 text-[var(--accent)]" />
-                  <span>View Resume</span>
+                  <Briefcase className="h-4 w-4 text-[var(--accent)]" />
+                  <span>View Experience</span>
                 </Link>
 
                 <button
@@ -250,10 +249,10 @@ export function HeroSection() {
             </h2>
           </div>
           <Link
-            to="/resume"
+            to="/contact"
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--accent)] hover:underline"
           >
-            <span>Open 1-page printable resume</span>
+            <span>Get in touch</span>
             <ArrowRight className="h-4 w-4" />
           </Link>
         </div>

@@ -7,17 +7,15 @@ import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
 import { Navbar } from './components/Navbar';
 import { ProjectsSection } from './components/ProjectsSection';
-import { ResumePage } from './components/ResumeModal';
 import { SkillsSection } from './components/SkillsSection';
 
 const ROUTE_TITLES: Record<string, string> = {
-  '/': 'Karthikeyan S — Portfolio & Resume',
+  '/': 'Karthikeyan S — Portfolio',
   '/experience': 'Experience — Karthikeyan S',
   '/projects': 'Projects — Karthikeyan S',
   '/skills': 'Skills — Karthikeyan S',
   '/education': 'Education & Certifications — Karthikeyan S',
   '/contact': 'Contact — Karthikeyan S',
-  '/resume': 'Printable Resume — Karthikeyan S',
 };
 
 function ScrollAndTitleManager() {
@@ -25,7 +23,7 @@ function ScrollAndTitleManager() {
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'auto' });
-    document.title = ROUTE_TITLES[pathname] ?? 'Karthikeyan S — Portfolio & Resume';
+    document.title = ROUTE_TITLES[pathname] ?? 'Karthikeyan S — Portfolio';
   }, [pathname]);
 
   return null;
@@ -56,7 +54,6 @@ export function App() {
           <Route path="/skills" element={<SkillsSection />} />
           <Route path="/education" element={<CredentialsSection />} />
           <Route path="/contact" element={<ContactSection />} />
-          <Route path="/resume" element={<ResumePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

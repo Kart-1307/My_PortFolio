@@ -1,19 +1,15 @@
 import { Github, Linkedin, Mail } from 'lucide-react';
-import { Link } from 'react-router-dom';
 import { PROFILE } from '../data/portfolioData';
 
 export function Footer() {
   return (
-    <footer className="no-print border-t border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
+    <footer className="border-t border-[var(--border-subtle)] bg-[var(--bg-canvas)]">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-4 py-8 text-xs text-[var(--text-muted)] sm:flex-row sm:px-6">
         <p>
           © {new Date().getFullYear()} {PROFILE.name} · {PROFILE.degreeShort}
         </p>
 
         <div className="flex flex-wrap items-center gap-5">
-          <Link to="/resume" className="transition-colors hover:text-[var(--text-primary)]">
-            Resume
-          </Link>
           <a
             href={PROFILE.githubUrl}
             target="_blank"
